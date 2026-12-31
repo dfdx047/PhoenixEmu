@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (c) 2026 DFD (dfdx047)
+# Additional terms under GPLv3 Section 7(b) apply to DFD (dfdx047) contributions; see NOTICE.
+
 # Confere se um .so esta alinhado para paginas de 16 KB.
 #
 # O sintoma de nao estar e cruel: no Android 15+ o dlopen falha com uma mensagem
