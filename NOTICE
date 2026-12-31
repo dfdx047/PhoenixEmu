@@ -1,0 +1,34 @@
+PhoenixEmu
+Copyright (c) 2026 DFD (dfdx047)
+Repository: https://github.com/dfdx047/PhoenixEmu
+
+PhoenixEmu is licensed under the GNU General Public License v3.0 (GPL-3.0-only;
+see LICENSE).
+
+================================================================================
+Additional Terms under GPLv3 Section 7(b) (DFD (dfdx047) contributions only)
+================================================================================
+
+Pursuant to Section 7(b) of the GNU General Public License version 3, the
+following additional requirement applies ONLY to the code and contributions
+authored by DFD (dfdx047) in this repository:
+
+  Redistributions and modified versions must preserve reasonable legal notices
+  and author attributions for DFD (dfdx047) — including copyright/SPDX headers
+  in the source files authored by DFD (dfdx047) and the author/project
+  attribution displayed in the application's "About" ("Sobre") screen.
+
+This Section 7(b) requirement applies strictly to DFD (dfdx047)'s own original
+contributions and does NOT add restrictions to, nor alter the licenses of, any
+third-party components.
+
+================================================================================
+Third-Party Components and Credits
+================================================================================
+
+- libretro API (MIT) — https://www.libretro.com/
+- Mesen (GPL-3.0) — NES core — https://github.com/SourMesen/Mesen
+- Snes9x (Snes9x non-commercial license) — SNES core (`libsnes9x.so`) — https://github.com/snes9xgit/snes9x
+- rcheevos (MIT) — RetroAchievements client library (`emulator/src/main/cpp/third_party/rcheevos`)
+- Oboe (Apache-2.0) — low-latency Android audio
+- AndroidX / Jetpack Compose / Material 3 / Kotlin (Apache-2.0)

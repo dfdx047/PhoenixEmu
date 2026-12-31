@@ -102,7 +102,7 @@
     <string name="sobre_versao">Versão %1$s</string>
     <string name="sobre_descricao">Um emulador de NES e SNES construído do zero, com foco em elegância, performance e comodidades modernas.</string>
     <string name="sobre_desenvolvido_por">Desenvolvido por</string>
-    <string name="sobre_autor">dfdx047</string>
+    <string name="sobre_autor">DFD (dfdx047)</string>
     <string name="sobre_doacao_desc">O Phoenix Emu é gratuito e vai continuar sendo. Se ele te serve, um café ajuda.</string>
     <string name="sobre_licenca_desc">Software livre. Os núcleos de emulação são projetos de terceiros, cada um com a sua própria licença.</string>
     <!-- RetroAchievements -->

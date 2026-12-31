@@ -142,6 +142,10 @@ O Phoenix Emu é um emulador. Ele **não** inclui ROMs, BIOS ou qualquer jogo pr
 - [RAWG](https://rawg.io/), dados e capas dos jogos
 - [RetroAchievements](https://retroachievements.org/) e [rcheevos](https://github.com/RetroAchievements/rcheevos) (MIT)
 
+## Como dar crédito
+
+Se você fizer fork, redistribuir ou reutilizar código escrito por **DFD (dfdx047)** no PhoenixEmu, mantenha [LICENSE](LICENSE), [NOTICE](NOTICE), os cabeçalhos de copyright/SPDX nos arquivos de autoria de **DFD (dfdx047)** e a atribuição na tela **Sobre** do app (termo adicional da **Seção 7(b)** da GPLv3 apenas para a parte de DFD (dfdx047) — veja [NOTICE](NOTICE)), creditando **DFD (dfdx047)** ([https://github.com/dfdx047/PhoenixEmu](https://github.com/dfdx047/PhoenixEmu)) junto aos projetos de terceiros.
+
 ## Licença
 
 O Phoenix Emu é licenciado sob a **GNU General Public License v3.0**. Veja [LICENSE](LICENSE). O núcleo Mesen incluído é GPL. O núcleo Snes9x incluído é distribuído sob a [licença do Snes9x](https://github.com/snes9xgit/snes9x/blob/master/LICENSE), que permite redistribuição gratuita mas **não o uso comercial**; por isso o Phoenix Emu é gratuito e deve permanecer não comercial enquanto incluir esse núcleo. O `rcheevos` é licenciado sob MIT.
